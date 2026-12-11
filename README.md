@@ -20,6 +20,7 @@ Built-in Functions: Includes print(), input(), len(), range(), type(), str(), in
 Interactive REPL: Execute NovaLang expressions interactively.
 File Execution: Run programs saved using the .nova extension.
 Error Handling: Provides syntax and runtime error reporting.
+
 🛠️ Technologies
 Python 3.10+
 Object-oriented programming
@@ -27,6 +28,7 @@ Lexical analysis
 Recursive-descent parsing
 Abstract Syntax Trees
 Interpreter design
+
 📁 Project Structure
 
 text
@@ -49,6 +51,7 @@ NovaLang-REPL/
 │
 ├── README.md
 └── LICENSE
+
 🚀 Getting Started
 Prerequisites
 Python 3.10 or newer
@@ -79,6 +82,7 @@ Execute a .nova program:
 
 bash
 python main.py examples/example.nova
+
 💻 Example Code
 NovaLang uses a Python-inspired syntax.
 
@@ -122,6 +126,7 @@ let numbers = [10, 20, 30, 40]
 print(numbers)
 print(numbers[0])
 print(len(numbers))
+
 🧪 Testing
 Run the automated test suite:
 
@@ -139,6 +144,7 @@ Creating and traversing an Abstract Syntax Tree.
 Implementing an interpreter and runtime environment.
 Managing variables and function execution.
 Developing an interactive programming environment.
+
 🔮 Future Development
 Planned improvements include:
 
@@ -151,6 +157,7 @@ More comprehensive built-in functions.
 Better syntax highlighting.
 Enhanced debugging and error messages.
 Expanded automated testing.
+
 👨‍💻 Author
 Zakqas09
 
