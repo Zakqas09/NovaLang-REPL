@@ -1,0 +1,33 @@
+
+# NovaLang Advanced Calculator
+
+# Basic arithmetic
+print 10 + 5
+print 10 - 5
+print 10 * 5
+print 10 / 5
+
+# Division operations
+print 17 // 5
+print 17 % 5
+
+# Powers
+print 5 ^ 2
+print 2 ^ 10
+print 3 ^ 3
+
+# Decimal calculations
+print 10.5 / 2
+print 2.5 ^ 2
+
+# Negative numbers
+print -10 + 5
+print -2 ^ 2
+
+# Operator precedence
+print 2 + 3 * 4
+print (2 + 3) * 4
+
+# Combined calculations
+let result = (5 ^ 2) + (10 * 3) - 15
+print result

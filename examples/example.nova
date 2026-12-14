@@ -1,0 +1,81 @@
+
+# NovaLang Conditional Statements Demo
+
+# Example 1: Basic IF / ELSE
+
+let age = 20
+
+if age >= 18 {
+    print 1
+} else {
+    print 0
+}
+
+# Example 2: IF / ELIF / ELSE
+
+let score = 75
+
+if score >= 90 {
+    print 100
+} elif score >= 70 {
+    print 75
+} elif score >= 50 {
+    print 50
+} else {
+    print 0
+}
+
+# Example 3: Boolean variables
+
+let is_admin = true
+
+if is_admin {
+    print 1
+} else {
+    print 0
+}
+
+# Example 4: Logical operators
+
+let age = 20
+let has_permission = true
+
+if age >= 18 and has_permission {
+    print 200
+} else {
+    print 0
+}
+
+# Example 5: OR operator
+
+let score = 85
+
+if score >= 90 or score >= 80 {
+    print 1
+} else {
+    print 0
+}
+
+# Example 6: NOT operator
+
+let is_blocked = false
+
+if not is_blocked {
+    print 1
+} else {
+    print 0
+}
+
+# Example 7: Nested conditions
+
+let number = 15
+
+if number > 0 {
+    if number > 10 {
+        print 150
+    } else {
+        print 100
+    }
+} else {
+    print 0
+}
