@@ -1,166 +1,127 @@
-NovaLang 2.0 🚀
-NovaLang is an independent, Python-inspired interpreted programming language developed using Python. It features its own lexer, parser, Abstract Syntax Tree (AST), runtime environment and interpreter.
 
-The project explores the fundamentals of programming language design, including lexical analysis, syntax parsing, expression evaluation and code execution.
+# NovaLang
 
-✨ Features
-Custom Lexer: Converts source code into tokens.
-Parser: Analyses syntax and builds an Abstract Syntax Tree.
-AST: Represents program instructions in a structured format.
-Interpreter: Executes NovaLang instructions independently.
-Variables: Supports variable assignment and reassignment.
-Data Types: Integers, floating-point numbers, strings, booleans and None.
-Mathematical Operations: Addition, subtraction, multiplication, division, floor division, modulus and exponentiation.
-Data Structures: Lists and dictionaries.
-Conditional Statements: Supports if, elif and else.
-Loops: Supports for and while loops.
-Functions: Supports user-defined functions, parameters and return statements.
-Logical Operators: Supports and, or and not.
-Built-in Functions: Includes print(), input(), len(), range(), type(), str(), int() and more.
-Interactive REPL: Execute NovaLang expressions interactively.
-File Execution: Run programs saved using the .nova extension.
-Error Handling: Provides syntax and runtime error reporting.
+### A lightweight interpreted programming language built with Python.
 
-🛠️ Technologies
-Python 3.10+
-Object-oriented programming
-Lexical analysis
-Recursive-descent parsing
-Abstract Syntax Trees
-Interpreter design
+NovaLang is a custom programming language developed from scratch using Python. It features its own lexer, parser, syntax tree and interpreter, allowing users to write and execute simple programs through an interactive REPL or source files.
 
-📁 Project Structure
+## Features
 
-text
+- Custom lexical analysis and token generation.
+- Recursive descent parser.
+- Abstract syntax tree (AST).
+- Variable declaration and assignment.
+- Integer and decimal arithmetic.
+- Mathematical operator precedence.
+- Parentheses and unary operators.
+- Print statements.
+- Interactive REPL.
+- Execution of `.nova` source files.
+- Error handling and comments.
+
+## Project Structure
+
+```text
 NovaLang-REPL/
 │
-├── main.py
-├── lexer.py
-├── parser.py
-├── nodes.py
-├── interpreter.py
-├── runtime.py
-├── errors.py
-│
 ├── examples/
-│   ├── example.nova
-│   └── calculator.nova
+│   ├── calculator.nova
+│   └── example.nova
 │
-├── tests/
-│   └── test_language.py
-│
+├── errors.py
+├── interpreter.py
+├── lexer.py
+├── main.py
+├── nodes.py
+├── parser.py
+├── runtime.py
 ├── README.md
 └── LICENSE
+```
 
-🚀 Getting Started
-Prerequisites
-Python 3.10 or newer
-PyCharm, VS Code or another code editor
-Git (optional)
-No external Python packages are required.
+## Requirements
 
-Installation
+- Python 3.10 or later.
+- No external dependencies required.
+
+## Getting Started
+
 Clone the repository:
 
+```bash
+git clone YOUR_GITHUB_REPOSITORY_URL
+```
 
-bash
-git clone https://github.com/Zakqas09/NovaLang-REPL.git
-Navigate into the project directory:
+Navigate into the project:
 
-
-bash
+```bash
 cd NovaLang-REPL
-Running the Interpreter
-Start the interactive NovaLang terminal:
+```
 
+Start the interactive REPL:
 
-bash
+```bash
 python main.py
-Running a NovaLang File
-Execute a .nova program:
+```
 
+## Running NovaLang Programs
 
-bash
-python main.py examples/example.nova
+Run an example program:
 
-💻 Example Code
-NovaLang uses a Python-inspired syntax.
+```bash
+python main.py examples/calculator.nova
+```
 
-Variables and Mathematics
+## Example Syntax
 
-python
-let x = 9
-let y = 9
+```text
+let x = 10
+let y = 20
 
-print(x + y)
-print(x * y)
-print(x ** y)
-print(x ^ y)
-print(x % y)
-Conditional Statements
+print x + y
+print x * y
+```
 
-python
-let age = 20
+Output:
 
-if age >= 18:
-    print("You are an adult")
-else:
-    print("You are under 18")
-Loops
+```text
+30
+200
+```
 
-python
-for i in range(1, 6):
-    print(i)
-Functions
+## How It Works
 
-python
-def square(number):
-    return number ** 2
+NovaLang uses a multi-stage execution process:
 
-print(square(5))
-Lists
+1. Lexer: Converts source code into tokens.
+2. Parser: Analyses tokens and creates an AST.
+3. AST: Represents the structure of the program.
+4. Interpreter: Evaluates the AST and executes instructions.
+5. Runtime: Connects the different components.
 
-python
-let numbers = [10, 20, 30, 40]
+## Development Goals
 
-print(numbers)
-print(numbers[0])
-print(len(numbers))
+NovaLang is an ongoing programming language project.
 
-🧪 Testing
-Run the automated test suite:
+Future improvements may include:
 
+- Conditional statements.
+- Loops and iteration.
+- Functions and parameters.
+- String data types.
+- Boolean expressions.
+- Improved debugging tools.
+- Better error reporting.
 
-bash
-python -m unittest discover -s tests -v
-The tests cover core functionality, including mathematical operations, variables, lists, functions, conditions and loops.
+## Technologies
 
-🎯 Project Objectives
-NovaLang was developed to explore how programming languages work internally and to gain practical experience with:
+- Python
+- Object-Oriented Programming
+- Lexical Analysis
+- Recursive Descent Parsing
+- Abstract Syntax Trees
+- Interpreter Design
 
-Designing a programming language.
-Building a lexical analyser and parser.
-Creating and traversing an Abstract Syntax Tree.
-Implementing an interpreter and runtime environment.
-Managing variables and function execution.
-Developing an interactive programming environment.
+---
 
-🔮 Future Development
-Planned improvements include:
-
-Improved multiline REPL support.
-Exception handling with try and except.
-Module and import support.
-Classes and object-oriented programming.
-Improved list and dictionary manipulation.
-More comprehensive built-in functions.
-Better syntax highlighting.
-Enhanced debugging and error messages.
-Expanded automated testing.
-
-👨‍💻 Author
-Zakqas09
-
-Developed as an independent software engineering and programming language project.
-
-NovaLang is an ongoing project. Its syntax and functionality are independently implemented and are inspired by Python, rather than being fully Python-compatible.
+Developed as an independent software development project.
